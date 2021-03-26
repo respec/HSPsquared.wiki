@@ -1,4 +1,4 @@
-Members of the RESPEC team developed the Hydrologic Simulation Program–FORTAN (HSPF) model over 40 years ago, and since that time, it has been used globally to support water-resource planning and management. The Hydrologic Simulation Program–Python (HSP2) model developed by RESPEC as part of an internally funded research and development (R&D) project uses modern technology to improve upon its predecessor HSPF model.  The development of HSP2 results in a model that:
+Members of the RESPEC team developed the Hydrologic Simulation Program–FORTRAN (HSPF) model over 40 years ago, and since that time, it has been used globally to support water-resource planning and management. The Hydrologic Simulation Program–Python (HSP2) model developed by RESPEC as part of an internally funded research and development (R&D) project uses modern technology to improve upon its predecessor HSPF model.  The development of HSP2 results in a model that:
 
 * retains all pertinent HSPF functionality (currently HSP2 supports the major hydrology modules), 
 * provides a migration path for legacy HSPF applications, 
