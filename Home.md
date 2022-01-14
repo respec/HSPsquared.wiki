@@ -1,4 +1,4 @@
-# History and Goals for the Hydrologic Simulation Program–Python (HSP2) 
+# Goals for Hydrologic Simulation Program–Python (HSP2) 
 
 Author: Jason Love, RESPEC
 December 20, 2017
@@ -22,7 +22,7 @@ It is anticipated that as we gather user feedback and gain support the remainder
 
 An introduction to HSP2 video is also available on You Tube at https://youtu.be/aeLScKsP1Wk. For additional HSP2 training or project based work utilizing HSP2 please contact Jason Love <Jason.Love@respec.com>.
 
-## Welcome to the HSP2 Project.
+# Welcome to the HSP2 Project
 
 Explore the other pages of this Wiki to learn:
 - [About-HSPF](https://github.com/respec/HSPsquared/wiki/About-HSPF)
